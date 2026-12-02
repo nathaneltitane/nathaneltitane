@@ -20,7 +20,7 @@ $( document ).ready ( function ( ) {
 
 			container.removeClass ( "hidden" );
 
-			 $( 'html, body' ).animate(
+			 $( '.page, .page-body' ).animate(
 
 				{ scrollTop: 0 },
 

@@ -1,6 +1,15 @@
 /* plain links */
 
-a {
+:where(
+	.drawer-link,
+	.avatar-link,
+	.authorship-link,
+	.landing-link,
+	.content-link,
+	.project-link,
+	.gallery-link,
+	.anchors-link
+) {
 	color: #666666;
 	display: block;
 	font-weight: normal;
@@ -12,17 +21,62 @@ a {
 
 /* link states without underline */
 
-a:active,
-a:focus,
-a:link,
-a:visited {
+:where(
+	.drawer-link,
+	.avatar-link,
+	.authorship-link,
+	.landing-link,
+	.content-link,
+	.project-link,
+	.gallery-link,
+	.anchors-link
+):active,
+:where(
+	.drawer-link,
+	.avatar-link,
+	.authorship-link,
+	.landing-link,
+	.content-link,
+	.project-link,
+	.gallery-link,
+	.anchors-link
+):focus,
+:where(
+	.drawer-link,
+	.avatar-link,
+	.authorship-link,
+	.landing-link,
+	.content-link,
+	.project-link,
+	.gallery-link,
+	.anchors-link
+):link,
+:where(
+	.drawer-link,
+	.avatar-link,
+	.authorship-link,
+	.landing-link,
+	.content-link,
+	.project-link,
+	.gallery-link,
+	.anchors-link
+):visited {
 	text-decoration: none;
 	outline: none;
 }
 
 /* links hover */
 
-a:hover {
+:where(
+	.drawer-link,
+	.avatar-link,
+	.authorship-link,
+	.landing-link,
+	.content-link,
+	.project-link,
+	.gallery-link,
+	.anchors-link
+):hover {
 	color: #f46f2cff;
 	text-decoration: none;
 	outline: none;
@@ -30,19 +84,21 @@ a:hover {
 
 /* links in the copyright line stay inline */
 
-.copyright .flex-cell a {
+.authorship-link {
 	display: inline;
 }
 
 /* drawer links */
 
-.drawer a {
+.drawer-link,
+.avatar-link,
+.authorship-link {
 	margin: 0px 0px 0px 0px;
 	overflow: hidden;
 }
 
 /* gallery links */
 
-.gallery a {
+.gallery-link {
 	flex: 1 1 400px;
 }

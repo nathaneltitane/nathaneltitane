@@ -200,7 +200,7 @@ project_add () {
 		text_keywords=", \"keywords\": \"${keywords_escaped}\""
 	fi
 
-	list_items+=( "					<li><a href=\"/${path_project}\">${text_item}</a></li>" )
+	list_items+=( "					<li class=\"project-item\"><a class=\"project-link\" href=\"/${path_project}\">${text_item}</a></li>" )
 	list_schema+=( "					{ \"@type\": \"ListItem\", \"position\": ${position_project}, \"item\": { \"@type\": \"CreativeWork\", \"name\": \"${name_escaped}\", \"image\": \"${url_site}/${path_project}\"${text_keywords}, \"creator\": { \"@id\": \"${url_site}/#person\" } } }" )
 
 }
@@ -264,16 +264,16 @@ index_write () {
 	cat > "${file_index}" << INDEX-SECTION
 ${text_before}${marker_begin}
 
-			<section id="${id_section}">
+			<section id="${id_section}" class="content-section">
 
-				<h2>${name_section}</h2>
+				<h2 class="section-title">${name_section}</h2>
 
-				<ul>
+				<ul class="project-list">
 ${text_items}				</ul>
 
 			</section>
 
-			<script type="application/ld+json">
+			<script class="script-structured" type="application/ld+json">
 			{
 				"@context": "https://schema.org",
 				"@type": "ItemList",
@@ -302,7 +302,7 @@ frobulator.fwd "Writing..."
 # page header
 
 cat << 'INDEX-HEADER' -> "graphic/index.html"
-		<script>
+		<script class="script-anchors">
 
 			// anchors module loads
 
@@ -403,9 +403,9 @@ CONTENT-CONTAINER
 # content image
 
 cat << CONTENT-IMAGE ->> "graphic/index.html"
-					<a href="/${path_content}">
+					<a class="gallery-link" href="/${path_content}">
 
-						<img src="/${path_content}"/>
+						<img class="gallery-image" src="/${path_content}"/>
 
 					</a>
 

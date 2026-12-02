@@ -1,6 +1,8 @@
 /* horizontal rules */
 
-hr {
+:where(
+	.horizontal-rule
+) {
 	border-top: 1px solid #666666ff;
 	border-right: none;
 	border-bottom: none;

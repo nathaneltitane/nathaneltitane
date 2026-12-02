@@ -1,8 +1,8 @@
 // smooth scrolling link //
 
-$( 'a' ).click ( function ( ) {
+$( '.drawer-link, .avatar-link, .authorship-link, .landing-link, .content-link, .project-link, .gallery-link, .anchors-link' ).click ( function ( ) {
 
-	$( 'html, body' ).animate ( {
+	$( '.page, .page-body' ).animate ( {
 
 		scrollTop: $( $.attr ( this, 'href' ) ).offset ( ).top
 

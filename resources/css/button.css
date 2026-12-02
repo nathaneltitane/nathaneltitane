@@ -9,7 +9,7 @@
 
 /* clickable buttons bolden on hover */
 
-a.button:hover {
+.drawer-link.button:hover {
 	font-weight: bold;
 }
 

@@ -145,11 +145,11 @@ frobulator.fwd "Writing..."
 cat << MODEL-DRAWER-HEADER -> "resources/modules/drawer.html"
 <!-- scripts -->
 
-<script src="/resources/javascript/drawer.js" type="text/javascript"></script>
+<script class="script-drawer" src="/resources/javascript/drawer.js" type="text/javascript"></script>
 
-<script src="/resources/javascript/load.js" type="text/javascript"></script>
+<script class="script-load" src="/resources/javascript/load.js" type="text/javascript"></script>
 
-<script src="/resources/javascript/year.js" type="text/javascript"></script>
+<script class="script-year" src="/resources/javascript/year.js" type="text/javascript"></script>
 
 <!-- drawer -->
 
@@ -168,7 +168,7 @@ cat << MODEL-DRAWER-INDUSTRIAL ->> "resources/modules/drawer.html"
 
 			<div class="flex-cell">
 
-				<a class="button industrial" data-link="/industrial/">
+				<a class="button industrial drawer-link" data-link="/industrial/">
 
 					<div class="flex flex-middle">
 
@@ -203,7 +203,7 @@ cat << MODEL-DRAWER-GRAPHIC ->> "resources/modules/drawer.html"
 
 			<div class="flex-cell">
 
-				<a class="button graphic" data-link="/graphic/">
+				<a class="button graphic drawer-link" data-link="/graphic/">
 
 					<div class="flex flex-middle">
 
@@ -238,7 +238,7 @@ cat << MODEL-DRAWER-CODE ->> "resources/modules/drawer.html"
 
 			<div class="flex-cell">
 
-				<a class="button code" href="https://github.com/nathaneltitane/" target="_blank">
+				<a class="button code drawer-link" href="https://github.com/nathaneltitane/" target="_blank">
 
 					<div class="flex flex-middle">
 
@@ -274,7 +274,7 @@ cat << MODEL-DRAWER-CONTACT ->> "resources/modules/drawer.html"
 
 			<div class="flex-cell">
 
-				<a class="button contact" href="mailto:nathanel.titane@gmail.com">
+				<a class="button contact drawer-link" href="mailto:nathanel.titane@gmail.com">
 
 					<div class="flex flex-middle">
 
@@ -310,7 +310,7 @@ cat << MODEL-DRAWER-LINKEDIN ->> "resources/modules/drawer.html"
 
 			<div class="flex-cell">
 
-				<a class="button linkedin" href="https://www.linkedin.com/in/nathaneltitane" target="_blank">
+				<a class="button linkedin drawer-link" href="https://www.linkedin.com/in/nathaneltitane" target="_blank">
 
 					<div class="flex flex-middle">
 
@@ -383,9 +383,9 @@ cat << MODEL-DRAWER-COPYRIGHT ->> "resources/modules/drawer.html"
 
 					<div class="flex flex-column flex-center flex-middle">
 
-						<a class="flex" href="https://nathaneltitane.com" aria-label="N Λ T H Λ N E L">
+						<a class="flex avatar-link" href="https://nathaneltitane.com" aria-label="N Λ T H Λ N E L">
 
-							<div class="avatar avatar-64"></div>
+							<div class="avatar avatar-64 avatar-image"></div>
 
 						</a>
 
@@ -395,8 +395,8 @@ cat << MODEL-DRAWER-COPYRIGHT ->> "resources/modules/drawer.html"
 
 						<div class="flex-cell text-center">
 
-							<div>Version // ${date_version}</div>
-							<div><text id="year"></text> - <a href="https://github.com/nathaneltitane">N Λ T H Λ N E L</a> - <a href="https://github.com/nathaneltitane/nathaneltitane/issues">Submit bug reports or feature requests</a></div>
+							<div class="authorship-paragraph">Version // ${date_version}</div>
+							<div class="authorship-paragraph"><text id="year" class="authorship-year"></text> - <a class="authorship-link" href="https://github.com/nathaneltitane">N Λ T H Λ N E L</a> - <a class="authorship-link" href="https://github.com/nathaneltitane/nathaneltitane/issues">Submit bug reports or feature requests</a></div>
 
 						</div>
 

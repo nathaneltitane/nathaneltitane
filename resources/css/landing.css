@@ -58,7 +58,7 @@
 
 /* error pages link back home */
 
-.landing a {
+.landing-link {
 	color: #ccccccff;
 	display: inline;
 	font-weight: bold;
@@ -68,13 +68,13 @@
 
 /* error pages keep the link up 5s */
 
-.landing:has(a) {
+.landing:has(.landing-link) {
 	transition: opacity 0.5s ease 5s;
 }
 
 /* error pages show the link at once */
 
-#background.hover ~ .landing:has(a),
-.landing:has(a):hover {
+#background.hover ~ .landing:has(.landing-link),
+.landing:has(.landing-link):hover {
 	transition-delay: 0s;
 }

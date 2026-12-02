@@ -1,6 +1,6 @@
 /* page body */
 
-body {
+.page-body {
 	background: transparent;
 	color: #666666 !important;
 	font-family: 'Azeret Mono', monospace !important;

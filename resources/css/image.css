@@ -1,6 +1,8 @@
 /* fluid images */
 
-img {
+:where(
+	.gallery-image
+) {
 	height: auto;
 	width: 100%;
 	min-width: 256px;
@@ -16,13 +18,13 @@ img {
 
 /* container images */
 
-.container img {
+.gallery-image {
 	border-radius: 5px 5px 5px 5px;
 }
 
 /* transparent images on the render backdrop */
 
-.gallery img {
+.gallery-image {
 	background-color: #f0f0f0ff;
 	border-radius: 5px 5px 5px 5px;
 	height: 100%;
