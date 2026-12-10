@@ -77,7 +77,7 @@ frobulator.script
 
 # version ──────────────────────────────────────────────────────────────────────
 
-version="2026-10-04"
+version="2026-12-10"
 
 # usage ────────────────────────────────────────────────────────────────────────
 
@@ -93,7 +93,7 @@ do
 			echo
 			echo -e "-h, --help    Show [h]elp and usage information."
 			echo
-			echo -e "'${script}'   [ Version // ${version} ]"
+			echo -e "'${script}'   [ Version${marker_spc}${marker_hnt}${marker_spc}${version} ]"
 			echo
 
 			exit
@@ -243,7 +243,7 @@ index_write () {
 
 	if [[ "${text_index}" != *"${marker_begin}"*"${marker_end}"* ]]
 	then
-		frobulator.err "Markers missing" "[ ${file_index} // ${marker_begin} ]"
+		frobulator.err "Markers missing" "[ ${file_index}${marker_spc}${marker_hnt}${marker_spc}${marker_begin} ]"
 
 		return
 	fi
@@ -293,7 +293,7 @@ ${text_schema}
 			${marker_end}${text_after}
 INDEX-SECTION
 
-	frobulator.inf "Home page" "[ ${name_section} // ${#list_items[@]} projects ]"
+	frobulator.inf "Home page" "[ ${name_section}${marker_spc}${marker_hnt}${marker_spc}${#list_items[@]} projects ]"
 
 }
 
